@@ -25,7 +25,7 @@ module tb_multichannel_fifo;
             @(negedge clk);
             bus.wr_en = 1;
             bus.wr_ch = 2'd0;
-            bus.din   = 8'hA0 + k;
+            bus.din = 8'hA0 + data_t'(k);
             @(posedge clk);
         end
         @(negedge clk);

@@ -1,4 +1,2 @@
-﻿*.out
-*.vcd
-*.vvp
 obj_dir/
+*.vcd
